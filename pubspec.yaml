@@ -1,0 +1,42 @@
+name: likay_bato
+description: A 2D cartoon dodging game.
+
+publish_to: 'none' # Remove this line if you plan to publish
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Adjust based on your current Dart SDK
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # For saving High Scores
+  shared_preferences: ^2.2.2
+
+  # NEW: For playing sound effects (hit.wav and dodge.wav)
+  audioplayers: ^6.1.0
+
+  # The following adds the Cupertino Icons font to your application.
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+# ------------------------------------------------------------
+# FLUTTER CONFIGURATION (ASSETS)
+# ------------------------------------------------------------
+flutter:
+
+  # The following line ensures that the Material Icons font is included.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section below.
+  assets:
+    - assets/images/
+    - assets/sounds/
+    # If you had a custom font, you would uncomment the fonts section below
+
